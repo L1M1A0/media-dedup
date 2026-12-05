@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://l1m1a0.github.io/media-dedup/sitemap.xml
